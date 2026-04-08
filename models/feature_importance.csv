@@ -1,0 +1,21 @@
+feature,importance
+tenure,1.136627481312824
+Contract_Two year,0.8134148714173365
+InternetService_Fiber optic,0.6704789734045689
+MonthlyCharges,0.6659419994146328
+InternetService_DSL,0.6563487816247794
+Contract_Month-to-month,0.6242953318626995
+TotalCharges,0.4671471418112022
+PaperlessBilling,0.3354793007993437
+TechSupport_No internet service,0.3100405141512373
+StreamingMovies_No internet service,0.3100405141512373
+DeviceProtection_No internet service,0.3100405141512373
+OnlineBackup_No internet service,0.3100405141512373
+OnlineSecurity_No internet service,0.3100405141512373
+InternetService_No,0.3100405141512373
+StreamingTV_No internet service,0.3100405141512373
+StreamingMovies_Yes,0.23970266337820997
+Dependents,0.22919776368397454
+StreamingTV_Yes,0.22650053721428337
+StreamingMovies_No,0.2255724715984284
+MultipleLines_No phone service,0.21578600171221102

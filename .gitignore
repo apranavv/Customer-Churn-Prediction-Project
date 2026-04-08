@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+
+# Model artifacts (large binary files)
+models/*.pkl
+
+# Data files (can be large / sensitive)
+data/
+
+# Claude Code internals
+.claude/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
